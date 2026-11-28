@@ -63,7 +63,7 @@ export default function About() {
             <div className="animate-pulse-glow absolute h-[350px] w-[350px] rounded-full bg-[var(--accent)]/10 blur-[120px]" />
             <GlassCard className="relative z-10 h-[400px] w-[320px] overflow-hidden sm:h-[450px] sm:w-[360px] transition-all duration-500 hover:-translate-y-4 hover:rotate-2 hover:shadow-[0_0_40px_rgba(244,167,187,0.3)]">
               <Image
-                src="/images/profile/sidang2.jpeg"
+                src="/images/profile/ftcici.jpeg"
                 alt="Cici Sisilia — Sidang"
                 fill
                 sizes="(max-width: 640px) 320px, 360px"

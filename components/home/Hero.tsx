@@ -46,7 +46,7 @@ export default function Hero() {
 
             {/* Buttons */}
             <div className="animate-slide-up mt-10 flex flex-wrap gap-4" style={{ animationDelay: "600ms" }}>
-              <Button href="/cv/Cici-Sisilia-CV.pdf" target="_blank">
+              <Button href="/cv/CV-ATS-Cici-Sisilia.pdf" target="_blank">
                 🌸 Show CV
               </Button>
               <Button variant="secondary" href="#projects">
@@ -87,7 +87,7 @@ export default function Hero() {
 
               {/* Profile Image */}
               <Image
-                src="/images/profile/Pasfoto.jpeg"
+                src="/images/profile/ftcici1.jpeg"
                 alt="Cici Sisilia"
                 fill
                 sizes="(max-width: 640px) 340px, 370px"
@@ -101,17 +101,14 @@ export default function Hero() {
               {/* Profile Information */}
               <div className="absolute bottom-0 left-0 right-0 z-20 p-8">
 
-                <span className="inline-flex items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-400/15 px-4 py-2 text-xs font-medium text-emerald-300 backdrop-blur-md">
-                  <span className="h-2 w-2 animate-[pulse_2s_ease-in-out_infinite] rounded-full bg-emerald-400" />
-                  Available for Work
-                </span>
+
 
                 <h3 className="mt-5 text-3xl font-bold text-white">
                   Cici Sisilia
                 </h3>
 
                 <p className="mt-2 text-[var(--sakura-300)]">
-                  Junior Web Developer
+                  Data Admin & Web Project
                 </p>
 
               </div>
